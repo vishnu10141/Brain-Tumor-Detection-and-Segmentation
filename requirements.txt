@@ -1,0 +1,32 @@
+# Unified Requirements
+# Brain Tumor Detection and Segmentation
+# ========================================
+# Merges core/ and streamlit_app/ requirements.
+# Install with: pip install -r requirements.txt
+
+# ── Deep Learning ────────────────────────────────────────────────
+torch>=2.0
+torchvision>=0.15
+
+# ── Medical Imaging ──────────────────────────────────────────────
+nibabel>=5.0
+scikit-image>=0.20
+opencv-python>=4.8
+
+# ── Numerical & Scientific ───────────────────────────────────────
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+
+# ── Visualization ────────────────────────────────────────────────
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.15
+kaleido>=0.2
+imageio>=2.31
+
+# ── Dashboard ────────────────────────────────────────────────────
+streamlit>=1.28
+
+# ── Reporting ────────────────────────────────────────────────────
+reportlab>=4.0

@@ -1,0 +1,26 @@
+{
+    "volume_cm3": 163.56,
+    "brain_volume_ratio_pct": 13.53,
+    "dice": 0.031,
+    "volumetric_similarity": 0.308,
+    "centroid": [
+        117.9,
+        89.7,
+        56.7
+    ],
+    "region_approximation": "Right Posterior/Occipital Region",
+    "hemisphere": "Right",
+    "diameter_mm": 132.2,
+    "hausdorff_95_mm": 69.37,
+    "asd_mm": 24.05,
+    "growth_direction_vector": [
+        0.999,
+        -0.029,
+        -0.02
+    ],
+    "_voxel_dim": [
+        1.0,
+        1.0,
+        1.0
+    ]
+}

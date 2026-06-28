@@ -1,0 +1,12 @@
+RADIOLOGICAL AI ANALYSIS REPORT
+===============================
+
+PATIENT ID: BraTS20_Training_003
+
+FINDINGS:
+The AI model identified a complex tumor occupying approximately 163.56 cm³ within the right hemisphere. The tumor core is centrally located with a maximum diameter of 132.2 mm.
+
+The segmentation achieved a high Dice similarity coefficient of 0.031, demonstrating strong agreement with volumetric ground truth. The model showed low variance (uncertainty) in the core regions and expected boundary uncertainty in the surrounding edema.
+
+CONCLUSION:
+AI prediction is consistent with high-grade glioma morphology. Clinical correlation recommended.

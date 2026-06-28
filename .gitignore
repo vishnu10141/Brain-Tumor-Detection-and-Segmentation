@@ -1,0 +1,171 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# Brain Tumor Detection and Segmentation — .gitignore
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+.eggs/
+
+# ── Virtual Environments ────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env/
+.conda/
+conda-env/
+
+# ── Environment Variables ───────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── IDEs & Editors ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject.cfg
+.ropeproject/
+.project
+.pydevproject
+
+# ── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Model Weights & Checkpoints ──────────────────────────────────────────────
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.h5
+*.hdf5
+*.safetensors
+*.bin
+
+# ── Medical Imaging Data ─────────────────────────────────────────────────────
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.mhd
+*.nhdr
+*.nrrd
+
+# ── Datasets ─────────────────────────────────────────────────────────────────
+datasets/
+data/raw/
+data/processed/
+BraTS*/
+MICCAI_BraTS*/
+/kaggle/
+
+# ── Generated Outputs ────────────────────────────────────────────────────────
+outputs/
+final_results/
+results/
+logs/
+runs/
+cache/
+.cache/
+tmp/
+temp/
+
+# ── Archives ─────────────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tar.bz2
+*.7z
+*.rar
+
+# ── Streamlit ────────────────────────────────────────────────────────────────
+streamlit_app/pipeline.log
+.streamlit/secrets.toml
+
+# ── Weights & Biases ─────────────────────────────────────────────────────────
+wandb/
+
+# ── MLflow ───────────────────────────────────────────────────────────────────
+mlruns/
+mlartifacts/
+
+# ── Profiling ────────────────────────────────────────────────────────────────
+*.prof
+*.lprof
+
+# ── Coverage ─────────────────────────────────────────────────────────────────
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+.pytest_cache/
+.tox/
+nosetests.xml
+test-results/
+
+# ── Distribution ─────────────────────────────────────────────────────────────
+*.manifest
+MANIFEST
+
+# ── Large HTML Demo Files ─────────────────────────────────────────────────────
+# (3D interactive renders are too large for GitHub — keep GIFs only)
+assets/demo/*.html
+
+# ── Local model files inside submodules ─────────────────────────────────────
+core/models/*.pth
+core/models/*.pt
+segmentation_3d/models/*.pth
+segmentation_3d/models/*.pt
+segmentation_pipeline/models/*.pth
+segmentation_pipeline/models/*.pt
+streamlit_app/models/*.pth
+streamlit_app/models/*.pt
+streamlit_app/data/
+
+# ── Byte-compiled output dirs ────────────────────────────────────────────────
+core/outputs/
+segmentation_3d/outputs/
+segmentation_3d/volumes/
+segmentation_pipeline/outputs/
+
+# ── Python version file ──────────────────────────────────────────────────────
+.python-version
+
+# ── Empty artifact files ──────────────────────────────────────────────────────
+# Zero-byte file with no extension — Kaggle/shell execution artifact
+streamlit_app/python
+# Ignore screen recordings
+assets/screen_recordings/*.mp4

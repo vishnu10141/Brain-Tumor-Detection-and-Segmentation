@@ -1,0 +1,9 @@
+# Deployment Modules
+streamlit
+numpy
+scipy
+torch
+nibabel
+matplotlib
+plotly
+reportlab
